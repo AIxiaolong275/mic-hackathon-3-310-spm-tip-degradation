@@ -70,7 +70,7 @@ Serial alternative (25-40 min): `PYTHONPATH=<submission> python code/evaluation/
 
 ## 4. Validate `predictions.csv` before sending
 
-- 50 data rows (+1 header) and 13 columns: `scan_id, file, sha256, degraded, predicted_class,
+- 50 data rows (+1 header) and 12 columns: `scan_id, file, sha256, degraded, predicted_class,
   onset_line, p_deg_max, p_class_0, p_class_1, p_class_2, p_class_3, p_class_4`.
 - `scan_id`, `file`, `sha256` exactly match `data/blind_test/manifest.json` (same order).
 - `degraded` ∈ {0,1}; `onset_line` = -1 when degraded=0, else in [103,1023];
