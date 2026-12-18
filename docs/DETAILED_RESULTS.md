@@ -344,9 +344,9 @@ figures.
 
 | file | content |
 |---|---|
-| `figures/fig1_architecture.svg` | Method architecture: four causal evidence channels, Fusion2, trigger-aligned classifier and post-scan reconstruction. |
-| `figures/fig2_streaming_example_val029.png` | Validation scan `val_029` (abrupt fracture at line 185): raw trace rows and `p_deg(y)` of the baseline (tau 0.5, alarm at 256, latency +71) and FastStep-Fusion (tau 0.199, alarm at 185, latency 0). |
-| `figures/fig3_results_panel.png` | System comparison on validation; per-scan latency by true class (missed and premature placed at the official `1024 - y0` penalty); verification and holdout summary. |
-| `figures/fig4_reconstruction_and_failures.png` | Reconstructed vs true tip radius for `val_021` (blunting) and `val_042` (fracture); deconvolved surface on a bacteria scan (`val_040`); the two validation clean false alarms (`val_001`, `val_024`). |
+| `figures/fig1_method.png` | Method: four causal evidence streams feed one shared exceedance map into `p_deg(y)`; alarm at the first line with `p_deg >= tau = 0.1994`; classifier and post-scan reconstruction. Equations typeset from section 7. |
+| `figures/fig2_streaming_example_val029.png` | Validation scan `val_029` (abrupt fracture at line 185): raw trace rows, row mean (+3.7 nm step), and `p_deg(y)` of the baseline (tau 0.5, alarm at 256, latency +71) and FastStep-Fusion (tau 0.199, alarm at 185, latency 0). |
+| `figures/fig3_results_panel.png` | Validation results: valid detections (16 to 31 of 40), median latency (184 to 1 line) and macro-F1 (0.251 to 0.639); per-class F1 read from the official scoring JSON and checked against its confusion matrix — clean 0.667, blunting 0.737, fracture 0.667, double tip 0.421, debris 0.706 (10 scans per class). |
+| `figures/fig4_reconstruction_and_failures.png` | Reconstructed vs true tip radius for `val_021` (blunting): RMSE 0.89 vs 1.46 nm for the official baseline; deconvolved surface vs truth on `val_040` (RMSE 1.48 nm, r = 0.998); the two validation clean false alarms (`val_001` at line 168, `val_024` at line 273). |
 
-Per-figure captions and provenance are also in [`../figures/README.md`](../figures/README.md).
+Per-figure captions and provenance are also in [`../figures/README.md`](../figures/README.md); editable source for the 2-page report is in [`report_source/`](report_source/).
