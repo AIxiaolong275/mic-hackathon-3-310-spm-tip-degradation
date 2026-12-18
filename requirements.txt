@@ -1,18 +1,16 @@
-# Runtime requirements for the Challenge 3.10 submission (detector_v6)
-# Tested on CPython 3.12.10 (Windows 11 x64). The six joblib models in models/ are
-# scikit-learn 1.9.1 pickles; use scikit-learn==1.9.1 for bit-identical probabilities.
+# FastStep-Fusion - Challenge 3.10 (SPM tip degradation detection)
 #
-# Recommended: an isolated virtual environment
-#   python -m venv .venv-sub
-#   .venv-sub\Scripts\python -m pip install -r requirements.txt        (Windows)
-#   .venv-sub/bin/python -m pip install -r requirements.txt            (Linux/macOS)
-#
-# Alternative: install only the three missing packages into the official runtime
-# (numpy/scipy there are pinned by the participant package; expected compatible)
-#   python -m pip install pandas==3.1.1 scikit-learn==1.9.1 joblib==1.6.0 threadpoolctl==3.8.0
+# Inference (submission_v7/, demo_quickstart.py, scripts/verify_results.py):
+#   Python 3.10+ (tested on CPython 3.12.10), NumPy/SciPy-only inference
+#   (no PyTorch, no scikit-learn, no joblib at inference time, no network access).
+#   Versions below are the ones used for the reported results.
 numpy==2.3.5
 scipy==1.18.1
-pandas==3.1.1
-scikit-learn==1.9.1
-joblib==1.6.0
-threadpoolctl==3.8.0
+#
+# Training scripts in training/ (optional - NOT needed to run the detector):
+#   scikit-learn (HistGradientBoosting) and pandas are used by some training scripts;
+#   the official participant package supplies its own simulator and evaluation code.
+#   See training/README.md.
+# scikit-learn==1.9.1
+# pandas==3.1.1
+# joblib==1.6.0
