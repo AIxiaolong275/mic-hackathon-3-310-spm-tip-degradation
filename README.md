@@ -4,7 +4,7 @@
 
 A strictly causal online detector for AFM/SPM tip degradation. As each trace/retrace row of a 1024-line scan arrives, it outputs a calibrated degradation probability, alarms on the first damaged line, names the damage type, and after the scan reconstructs the effective tip radius and the underlying surface. Challenge 3.10 (SPM Tip Degradation Detection), 3rd Machine Learning for Microscopy Hackathon, December 2026.
 
-**Film — "71 Lines Earlier":** [docs/Final_Video.mp4](docs/Final_Video.mp4) · [subtitles](docs/Final_Subtitles.srt) · **2-page report:** [docs/Final_Report.pdf](docs/Final_Report.pdf) (source: [docs/report_source/](docs/report_source/)) · **Code:** [submission_v7/](submission_v7/) · **Results:** [reports/](reports/) · **Detailed results:** [docs/DETAILED_RESULTS.md](docs/DETAILED_RESULTS.md) · **Audits:** [docs/AUDITS.md](docs/AUDITS.md)
+**Film — "71 Lines Earlier":** [▶ YouTube — youtu.be/wb1UcOovDzg](https://youtu.be/wb1UcOovDzg) · [docs/Final_Video.mp4](docs/Final_Video.mp4) · [subtitles](docs/Final_Subtitles.srt) · **2-page report:** [docs/Final_Report.pdf](docs/Final_Report.pdf) (source: [docs/report_source/](docs/report_source/)) · **Code:** [submission_v7/](submission_v7/) · **Results:** [reports/](reports/) · **Detailed results:** [docs/DETAILED_RESULTS.md](docs/DETAILED_RESULTS.md) · **Audits:** [docs/AUDITS.md](docs/AUDITS.md)
 
 ## One scan, replayed
 
